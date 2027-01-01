@@ -1,2 +1,2 @@
-# splitra
+# splivo
 Travel together. Split smarter.
